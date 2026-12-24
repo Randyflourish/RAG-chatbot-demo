@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "embedding_model": "BAAI/bge-small-zh-v1.5",
+    "embedding_dimension": 512,
+    "query_instruction": "為這個句子生成表示以用於搜尋相關文章：",
+    "chunk_size": 400,
+    "chunk_overlap": 60,
+    "created_at": "2026-12-23T08:53:08+00:00",
+    "sources": [
+      {
+        "path": "test.txt",
+        "encoding": "utf-8-sig",
+        "chunk_count": 7
+      }
+    ]
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "source": "test.txt",
+      "chunk_index": 0,
+      "text": "寒流規則怪談："
+    },
+    {
+      "id": 1,
+      "source": "test.txt",
+      "chunk_index": 1,
+      "text": "1. 如果你睡著了，請你不要醒來。"
+    },
+    {
+      "id": 2,
+      "source": "test.txt",
+      "chunk_index": 2,
+      "text": "2. 如果你沒睡著，請你不要睡著。"
+    },
+    {
+      "id": 3,
+      "source": "test.txt",
+      "chunk_index": 3,
+      "text": "3. 如果你在的地方沒有兩件以上的棉被，那你絕對在夢裡。"
+    },
+    {
+      "id": 4,
+      "source": "test.txt",
+      "chunk_index": 4,
+      "text": "4. 如果你在夢裡，請不要相信任何叫你醒來的聲音。"
+    },
+    {
+      "id": 5,
+      "source": "test.txt",
+      "chunk_index": 5,
+      "text": "5. 棉被永遠都是你的歸宿。"
+    },
+    {
+      "id": 6,
+      "source": "test.txt",
+      "chunk_index": 6,
+      "text": "當你醒來時，你可以通關這次的怪談，所以趕快醒來..."
+    }
+  ]
+}
